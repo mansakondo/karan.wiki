@@ -1,5 +1,13 @@
+### Cataloging
+> In library and information science, cataloging (US) or cataloguing (UK) is the process of creating metadata representing information resources, such as books, sound recordings, moving images, etc. Cataloging provides information such as creator names, titles, and subject terms that describe resources, typically through the creation of bibliographic records. The records serve as surrogates for the stored information resources. Since the 1970s these metadata are in machine-readable form and are indexed by information retrieval tools, such as bibliographic databases or search engines. While typically the cataloging process results in the production of library catalogs, it also produces other types of discovery tools for documents and collections. - Wkipedia
+
 ### Integrated Library Management System (ILS)
-A software which automates most of library processes, from cataloging to the making of an [OPAC](https://github.com/mansakondo/karan/wiki/Glossary#opac-online-public-access-catalog), passing by loan management and more. (also known as "Library Management System")
+A software which automates most of library processes, from cataloging to the making of an [OPAC](https://github.com/mansakondo/karan/wiki/Glossary#opac-online-public-access-catalog), passing by loan management and more.
+
+### Library Management
+
+### Library Management System
+See [ILS](https://github.com/mansakondo/karan/wiki/Glossary#integrated-library-management-system-ils)
 
 ### LRM (Library Reference Model)
 A model which represent bibliographic data as set of entities and relationships.
