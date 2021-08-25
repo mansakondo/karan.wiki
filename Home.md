@@ -1,6 +1,6 @@
 Welcome to the Karan wiki!
 
 See:
-* [Cataloging]()
+* [Cataloging](https://github.com/mansakondo/karan/wiki/Cataloging)
 * [OPAC (Online Public Access Catalog)]()
-* [Circulation]()
+* [Circulation](https://github.com/mansakondo/karan/wiki/Circulation)
