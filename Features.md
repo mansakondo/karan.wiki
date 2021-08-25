@@ -1,7 +1,7 @@
 ## Cataloging
-Add records:
-* - [ ] Create records
-* - [ ] Import records
-* - [ ] Search records
+Add MARC records:
+* - [ ] Create
+* - [ ] Import
+* - [ ] Search
 ## OPAC
 ## Circulation
