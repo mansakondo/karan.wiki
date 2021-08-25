@@ -5,4 +5,21 @@ Here's what [Wikipedia](https://en.wikipedia.org/wiki/Cataloging_(library_scienc
 ## What is MARC ?
 MARC stands for "Machine-Readable Cataloging". It's a family of formats that libraries uses to catalog their ressources.
 
-## Standards
+## IFLA-LRM (Library Reference Model)
+![LRM diagram from Wikipedia](https://upload.wikimedia.org/wikipedia/commons/1/14/IFLA-LRM_Overview_of_Relationships.png)
+
+## Implementation of LRM
+
+## API
+## Schema
+### Entity
+id | identiable_id | identiable_type | marc_record_id
+--- | --- | --- | ---
+integer | integer | string | integer
+
+
+### Reference
+id | type | entry | granularity | standard | language | script
+--- | --- | --- | --- | --- | --- | ---
+integer | string | string | string | string | string | string
+
