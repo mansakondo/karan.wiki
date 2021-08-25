@@ -1,7 +1,6 @@
-Welcome to the karan wiki!
+Welcome to the Karan wiki!
 
 See:
-* Introduction
-* Cataloging
-* OPAC (Online Public Access Catalog)
-* Circulation
+* [Cataloging]()
+* [OPAC (Online Public Access Catalog)]()
+* [Circulation]()
