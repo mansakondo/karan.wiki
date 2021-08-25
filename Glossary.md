@@ -1,5 +1,5 @@
 ### Integrated Library Management System (ILS)
-A software which automates most of library processes, from cataloging to the making of an [OPAC](), passing by loan management and more. (also known as "Library Management System")
+A software which automates most of library processes, from cataloging to the making of an [OPAC](https://github.com/mansakondo/karan/wiki/Glossary#opac-online-public-access-catalog), passing by loan management and more. (also known as "Library Management System")
 
 ### LRM (Library Reference Model)
 A model which represent bibliographic data as set of entities and relationships.
