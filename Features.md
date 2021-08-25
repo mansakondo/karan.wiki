@@ -1,7 +1,12 @@
 ## Cataloging
-Add MARC records:
-* - [ ] Create
+### MARC Record
+Adding:
+* - [ ] Creation
 * - [ ] Import
 * - [ ] Search
+
+Processing:
+* - [ ] Validation
+* - [ ] Mappping
 ## OPAC
 ## Circulation
