@@ -1,10 +1,10 @@
 ## Introduction
 MARC stands for "_Machine-Readable Cataloging_". It's a family of formats used by libraries to catalog their ressources.
 ## Structure
-A MARC record is composed of a...
+A MARC record is structured in 3 parts:
 * Leader
 * Directory
-* Set of fields
+* Fields
 
 ### Leader
 The leader is 24-characters long.
